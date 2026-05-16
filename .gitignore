@@ -1,0 +1,76 @@
+# --- DEPENDENCIES ---
+node_modules/
+/dist
+/www
+/platforms
+/plugins
+/.sourcemaps
+/.versions
+
+# --- ANGULAR ---
+.angular/
+/.angular/cache
+.sass-cache/
+/coverage
+/out-tsc
+/bazel-out
+
+# --- CAPACITOR & ANDROID/IOS ARTIFACTS ---
+# Abaikan folder build dan file sistem lokal di folder platform
+android/app/build/
+android/.gradle/
+android/.idea/
+android/local.properties
+android/capacitor-cordova-android-plugins
+ios/App/build/
+ios/App/Pods/
+ios/App/.idea/
+ios/App/Config.xcconfig
+
+# Abaikan aset web yang disalin oleh Capacitor (karena ini hasil build dari folder /www)
+android/app/src/main/assets/public
+ios/App/App/public
+
+# --- IDE & EDITORS ---
+.vscode/*
+!.vscode/settings.json
+!.vscode/tasks.json
+!.vscode/launch.json
+!.vscode/extensions.json
+.history/
+.idea/
+*.iml
+*.sublime-project
+*.sublime-workspace
+.project
+.classpath
+.settings/
+
+# --- LOGS ---
+*.log
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+log.txt
+
+# --- SYSTEM FILES ---
+.DS_Store
+Thumbs.db
+$RECYCLE.BIN/
+ehthumbs.db
+Desktop.ini
+
+# --- SENSITIVE DATA (KEAMANAN) ---
+# Jika Anda punya file environment atau kunci API, sebaiknya diabaikan
+.env
+.env.local
+.env.*.local
+*.jks
+*.keystore
+google-services.json
+GoogleService-Info.plist
+
+# --- TEMPORARY ---
+.tmp
+*.tmp
+*.tmp.*

@@ -1,0 +1,7 @@
+{
+  "name": "PlayNotify",
+  "integrations": {
+    "capacitor": {}
+  },
+  "type": "angular"
+}
